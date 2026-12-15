@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara605
+          ./bin/ara605 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara605 demo
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara605 grafico /tmp/ara605-grafico.svg
+          diff assets/grafico.svg /tmp/ara605-grafico.svg
+      - name: Tarefas de exemplo
+        run: ./bin/ara605 tarefas exemplo/tarefas.json
