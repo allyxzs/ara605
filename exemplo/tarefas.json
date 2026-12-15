@@ -1,0 +1,27 @@
+[
+  {
+    "nome": "Backup das fotos",
+    "cron": "0 2 * * *",
+    "comando": "backup-local --destino disco-externo"
+  },
+  {
+    "nome": "Relatório da manhã",
+    "cron": "0 9 * * 1-5",
+    "comando": "relatorio --enviar-para-equipe"
+  },
+  {
+    "nome": "Limpeza semanal",
+    "cron": "30 3 * * 0",
+    "comando": "limpar-temporarios --dias 30"
+  },
+  {
+    "nome": "Sincronizar notas",
+    "cron": "*/30 8-18 * * 1-5",
+    "comando": "notas sync"
+  },
+  {
+    "nome": "Lembrete de água",
+    "cron": "0 10,15 * * *",
+    "comando": "lembrete agua"
+  }
+]
