@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#efe6d0"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#3a2a16">ARA 605 Agendador Universal — execuções em 7 dias</text>
+<text x="40" y="76" font-family="Georgia,serif" font-size="15" fill="#6b543a">Simulação offline a partir de 2026-12-15T00:00:00.000Z; total 137, conflitos 15</text>
+<rect x="70" y="363" width="86" height="17" fill="#8a5a2b"/>
+<text x="113" y="353" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#3a2a16">7</text>
+<text x="113" y="406" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">Backup das</text>
+<text x="113" y="426" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">fotos</text>
+<rect x="220" y="368" width="86" height="12" fill="#b9822e"/>
+<text x="263" y="358" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#3a2a16">5</text>
+<text x="263" y="406" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">Relatório da</text>
+<text x="263" y="426" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">manhã</text>
+<rect x="370" y="378" width="86" height="2" fill="#5d7a52"/>
+<text x="413" y="368" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#3a2a16">1</text>
+<text x="413" y="406" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">Limpeza</text>
+<text x="413" y="426" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">semanal</text>
+<rect x="520" y="120" width="86" height="260" fill="#7a4a6b"/>
+<text x="563" y="110" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#3a2a16">110</text>
+<text x="563" y="406" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">Sincronizar</text>
+<text x="563" y="426" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">notas</text>
+<rect x="670" y="347" width="86" height="33" fill="#3f6b7a"/>
+<text x="713" y="337" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#3a2a16">14</text>
+<text x="713" y="406" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">Lembrete de</text>
+<text x="713" y="426" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#3a2a16">água</text>
+<line x1="40" y1="380" x2="780" y2="380" stroke="#8a6a3f" stroke-width="2"/>
+</svg>
